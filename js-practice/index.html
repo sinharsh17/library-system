@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script>
+        function myfunction(){
+            document.getElementById("demo").innerHTML = "Content Changed!";
+        }
+    </script>
+    <script src="js1.js" async></script>
+</head>
+<body>
+    <h1>This is Home Page</h1>
+    <h2 id="demo1">Adding js in HTML page</h2>
+    <script>
+        function myfunc(){
+            document.getElementById("demo1").innerHTML = "Hello World!";
+            alert('Button Clicked!');
+        }
+    </script>
+    <button type="button" onclick="myfunc()">Click Here</button>
+    <h3 id="demo" style="color:aqua">Harshit Singh</h3>
+    <button type="button" onclick="myfunction()">Click Here</button>
+    <h4 id="greet">This is Sparta!</h4>
+    <button type="button" onclick="greet()">Click Here</button>
+</body>
+</html>

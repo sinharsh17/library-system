@@ -1,0 +1,8 @@
+{
+  "courses": [
+    { "id": 1, "title": "Introduction to JavaScript", "duration": "4 weeks" },
+    { "id": 2, "title": "HTML & CSS Basics", "duration": "3 weeks" },
+    { "id": 3, "title": "Responsive Design Principles", "duration": "2 weeks" },
+    {"id": 4, "title": "Test", "duration": "1 week" }
+  ]
+}
